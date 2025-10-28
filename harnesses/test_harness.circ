@@ -102,8 +102,8 @@
       <a name="valign" val="base"/>
     </tool>
   </lib>
-  <lib desc="file#../cpu/mem.circ" name="4"/>
-  <lib desc="file#../cpu/cpu.circ" name="5"/>
+  <lib desc="file#/cs61c/project/proj3/cpu/mem.circ" name="4"/>
+  <lib desc="file#/cs61c/project/proj3/cpu/cpu.circ" name="5"/>
   <main name="test_harness"/>
   <options>
     <a name="gateUndefined" val="ignore"/>
